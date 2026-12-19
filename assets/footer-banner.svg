@@ -1,0 +1,29 @@
+<svg width="1200" height="118" viewBox="0 0 1200 118" fill="none" xmlns="http://www.w3.org/2000/svg" role="img" aria-label="Footer banner">
+  <defs>
+    <linearGradient id="fBg" x1="0" y1="0" x2="1200" y2="118" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#050816" />
+      <stop offset="50%" stop-color="#0B1128" />
+      <stop offset="100%" stop-color="#111234" />
+    </linearGradient>
+    <linearGradient id="fLine" x1="0" y1="0" x2="1200" y2="0" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#050816" stop-opacity="0" />
+      <stop offset="25%" stop-color="#38BDF8" stop-opacity="0.7" />
+      <stop offset="50%" stop-color="#6366F1" stop-opacity="0.95" />
+      <stop offset="75%" stop-color="#A78BFA" stop-opacity="0.7" />
+      <stop offset="100%" stop-color="#050816" stop-opacity="0" />
+    </linearGradient>
+    <pattern id="fGrid" width="36" height="36" patternUnits="userSpaceOnUse">
+      <path d="M 36 0 L 0 0 0 36" fill="none" stroke="#94A3B8" stroke-opacity="0.05" stroke-width="1" />
+    </pattern>
+    <clipPath id="fClip">
+      <rect width="1200" height="118" rx="14" />
+    </clipPath>
+  </defs>
+  <g clip-path="url(#fClip)">
+    <rect width="1200" height="118" fill="url(#fBg)" />
+    <rect width="1200" height="118" fill="url(#fGrid)" />
+    <rect x="0" y="0" width="1200" height="2" fill="url(#fLine)" />
+    <text x="600" y="54" text-anchor="middle" fill="#E2E8F0" font-family="'Inter', 'Segoe UI', -apple-system, Helvetica, Arial, sans-serif" font-size="17" font-weight="500" letter-spacing="0.3">&#8220;Build with curiosity. Engineer with intent. Improve with every iteration.&#8221;</text>
+    <text x="600" y="84" text-anchor="middle" fill="#60A5FA" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="11.5" font-weight="600" letter-spacing="2.2">PARTH DAHIPHALE  &#183;  GITHUB.COM/PARTHDAHIPHALE6363-UI</text>
+  </g>
+</svg>
