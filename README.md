@@ -1,7 +1,7 @@
 <div align="center">
 
 <!-- HERO BANNER -->
-<img width="100%" src="./assets/hero-banner.svg" alt="Parth Dahiphale — AI Engineer, Builder, Problem Solver" />
+<img width="100%" src="https://raw.githubusercontent.com/parthdahiphale6363-ui/parthdahiphale6363-ui/53e6855/assets/hero-banner.svg" alt="Parth Dahiphale — AI Engineer, Builder, Problem Solver" />
 
 <br/><br/>
 
@@ -13,16 +13,12 @@
 <br/>
 
 <!-- MINIMAL PROFILE BADGES -->
-<a href="https://github.com/parthdahiphale6363-ui">
-  <img src="https://img.shields.io/badge/GitHub-parthdahiphale6363--ui-0B1120?style=for-the-badge&logo=github&logoColor=60A5FA&labelColor=050816" alt="GitHub Profile" />
-</a>
-<img src="https://img.shields.io/github/followers/parthdahiphale6363-ui?style=for-the-badge&logo=github&logoColor=A78BFA&label=Followers&color=0B1120&labelColor=050816" alt="GitHub Followers" />
-<img src="https://komarev.com/ghpvc/?username=parthdahiphale6363-ui&style=for-the-badge&color=1D4ED8&labelColor=050816&label=PROFILE+VIEWS" alt="Profile Views" />
+<a href="https://github.com/parthdahiphale6363-ui"><img src="https://img.shields.io/badge/GitHub-parthdahiphale6363--ui-0B1120?style=for-the-badge&logo=github&logoColor=60A5FA&labelColor=050816" alt="GitHub Profile" /></a>&nbsp;<img src="https://img.shields.io/github/followers/parthdahiphale6363-ui?style=for-the-badge&logo=github&logoColor=A78BFA&label=Followers&color=0B1120&labelColor=050816" alt="GitHub Followers" />&nbsp;<img src="https://komarev.com/ghpvc/?username=parthdahiphale6363-ui&style=for-the-badge&color=1D4ED8&label=PROFILE+VIEWS" alt="Profile Views" />
 
 </div>
 
 <br/>
-<img width="100%" src="./assets/section-divider.svg" alt="" />
+<img width="100%" src="https://raw.githubusercontent.com/parthdahiphale6363-ui/parthdahiphale6363-ui/53e6855/assets/section-divider.svg" alt="" />
 <br/>
 
 ## 01 &nbsp;`ABOUT ME`
@@ -49,7 +45,7 @@ My focus is building **real-world intelligent systems** — moving past toy demo
 </table>
 
 <br/>
-<img width="100%" src="./assets/section-divider.svg" alt="" />
+<img width="100%" src="https://raw.githubusercontent.com/parthdahiphale6363-ui/parthdahiphale6363-ui/53e6855/assets/section-divider.svg" alt="" />
 <br/>
 
 ## 02 &nbsp;`FEATURED PROJECTS`
@@ -106,7 +102,7 @@ My focus is building **real-world intelligent systems** — moving past toy demo
 </table>
 
 <br/>
-<img width="100%" src="./assets/section-divider.svg" alt="" />
+<img width="100%" src="https://raw.githubusercontent.com/parthdahiphale6363-ui/parthdahiphale6363-ui/53e6855/assets/section-divider.svg" alt="" />
 <br/>
 
 ## 03 &nbsp;`TECH STACK`
@@ -152,7 +148,7 @@ My focus is building **real-world intelligent systems** — moving past toy demo
 </details>
 
 <br/>
-<img width="100%" src="./assets/section-divider.svg" alt="" />
+<img width="100%" src="https://raw.githubusercontent.com/parthdahiphale6363-ui/parthdahiphale6363-ui/53e6855/assets/section-divider.svg" alt="" />
 <br/>
 
 ## 04 &nbsp;`GITHUB ANALYTICS`
@@ -170,7 +166,7 @@ My focus is building **real-world intelligent systems** — moving past toy demo
 </div>
 
 <br/>
-<img width="100%" src="./assets/section-divider.svg" alt="" />
+<img width="100%" src="https://raw.githubusercontent.com/parthdahiphale6363-ui/parthdahiphale6363-ui/53e6855/assets/section-divider.svg" alt="" />
 <br/>
 
 ## 05 &nbsp;`CONNECT`
@@ -181,16 +177,10 @@ My focus is building **real-world intelligent systems** — moving past toy demo
 
 <br/>
 
-<a href="https://github.com/parthdahiphale6363-ui">
-  <img src="https://img.shields.io/badge/GitHub-parthdahiphale6363--ui-0B1120?style=for-the-badge&logo=github&logoColor=60A5FA&labelColor=050816" alt="GitHub" />
-</a>
-&nbsp;
-<a href="https://www.linkedin.com/in/parth-dahiphale-7291773b7/">
-  <img src="https://img.shields.io/badge/LinkedIn-Parth_Dahiphale-0B1120?style=for-the-badge&logo=linkedin&logoColor=A78BFA&labelColor=050816" alt="LinkedIn" />
-</a>
+<a href="https://github.com/parthdahiphale6363-ui"><img src="https://img.shields.io/badge/GitHub-parthdahiphale6363--ui-0B1120?style=for-the-badge&logo=github&logoColor=60A5FA&labelColor=050816" alt="GitHub" /></a>&nbsp;&nbsp;<a href="https://www.linkedin.com/in/parth-dahiphale-7291773b7/"><img src="https://img.shields.io/badge/LinkedIn-Parth_Dahiphale-0B1120?style=for-the-badge&logo=linkedin&logoColor=A78BFA&labelColor=050816" alt="LinkedIn" /></a>
 
 <br/><br/>
 
-<img width="100%" src="./assets/footer-banner.svg" alt="Footer Banner" />
+<img width="100%" src="https://raw.githubusercontent.com/parthdahiphale6363-ui/parthdahiphale6363-ui/53e6855/assets/footer-banner.svg" alt="Footer Banner" />
 
 </div>
